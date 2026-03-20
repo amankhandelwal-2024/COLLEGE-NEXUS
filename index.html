@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>College Nexus - Take Your Next Step</title>
+  <meta name="description"
+    content="Personalized career guidance for students in India and abroad. From stream selection to final admission — we design futures." />
+  <meta property="og:title" content="College Nexus - Take Your Next Step" />
+  <meta property="og:description" content="We don't just suggest colleges. We design futures." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════
+     HEADER
+════════════════════════════════════ -->
+  <header id="header">
+    <a href="#" class="logo">
+      <img src="logo (1).png" alt="College Nexus" class="logo-img" />
+    </a>
+
+    <nav id="nav" role="navigation" aria-label="Main navigation">
+      <a href="#problem">About</a>
+      <a href="#pathways">Services</a>
+      <a href="#institutions">Institutions</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#cta">Contact</a>
+      <button class="btn-primary" onclick="openModal()">Book Private Counselling</button>
+    </nav>
+
+    <div class="hamburger" id="hamburger" role="button" aria-label="Toggle menu" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <!-- ════════════════════════════════════
+     HERO — Full-screen video
+════════════════════════════════════ -->
+  <section id="hero" aria-label="Hero">
+
+    <!-- Video background — continuously looping -->
+    <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+      <source src="pseudo.mp4" type="video/mp4" />
+      <source src="pseudo.mp4" type="video/mp4" />
+      <source src="pseudo.mp4" type="video/mp4" />
+    </video>
+
+    <!-- Cinematic gradient overlays -->
+    <div class="hero-overlay-bottom" aria-hidden="true"></div>
+    <div class="hero-overlay-left" aria-hidden="true"></div>
+
+    <!-- Text content — bottom left -->
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot" aria-hidden="true"></span>
+        Premium Educational Advisory
+      </div>
+
+      <h1 class="hero-h1">
+        Your Future Is Too Important<br>
+        for <em>Guesswork.</em>
+      </h1>
+
+      <p class="hero-sub">
+        Personalized career guidance for students in India and abroad,
+        from stream selection to final admission.
+      </p>
+
+      <p class="hero-tagline">Take Your Next Step.</p>
+
+      <div class="hero-ctas">
+        <button class="btn-primary" onclick="openModal()">
+          Book Free Private Session
+        </button>
+        <a href="#pathways" class="btn-secondary">Explore Opportunities</a>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="metric">
+          <span class="metric-value" data-count="4000">0+</span>
+          <span class="metric-label">Students Guided</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value" data-count="30">0+</span>
+          <span class="metric-label">Cities Covered</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value" data-count="200">0+</span>
+          <span class="metric-label">Top Colleges Network</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value" data-count="98">0%</span>
+          <span class="metric-label">Success Rate</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator — bottom right -->
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+     PROBLEM + WHO WE ARE
+════════════════════════════════════ -->
+  <section id="problem">
+    <div class="container">
+      <div class="problem-grid">
+
+        <!-- Left — The challenge -->
+        <div>
+          <p class="section-label">The Challenge</p>
+          <h2 class="section-title">The Moment <span class="text-blue">Every Parent</span> Dreads.</h2>
+          <p class="section-sub">
+            Your child is at a crossroads. The options are endless, the stakes
+            are high, and every advisor seems to have a different answer.
+          </p>
+
+          <ul class="problem-list">
+            <li>
+              <span class="icon-x" aria-hidden="true">✕</span>
+              <span>Overwhelming number of courses and colleges which makes it impossible to compare meaningfully</span>
+            </li>
+            <li>
+              <span class="icon-x" aria-hidden="true">✕</span>
+              <span>Fear of choosing the wrong stream and wasting years of valuable potential</span>
+            </li>
+            <li>
+              <span class="icon-x" aria-hidden="true">✕</span>
+              <span>Unreliable online information that changes daily and contradicts itself</span>
+            </li>
+            <li>
+              <span class="icon-x" aria-hidden="true">✕</span>
+              <span>Admission deadlines, interview processes, and finances all converging at once</span>
+            </li>
+            <li>
+              <span class="icon-x" aria-hidden="true">✕</span>
+              <span>Mass counsellors who treat your child's future as a number on a spreadsheet</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right — The Challenge Picture -->
+        <div class="problem-image-wrapper">
+          <img src="students_planning.png" alt="Students receiving expert guidance" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+     OUR APPROACH
+════════════════════════════════════ -->
+  <section id="approach">
+    <div class="container">
+      <div class="approach-top-layout">
+        <!-- Left Title Area -->
+        <div class="approach-left">
+          <p class="section-label">Our Approach</p>
+          <h2 class="section-title">A Calm, Expert <span class="text-blue">Hand Guiding</span> Every Single Step.</h2>
+          <p class="section-sub">
+            We don't leave things to chance. Our process is designed to bring visibility, clarity, and precision to your
+            future.
+          </p>
+        </div>
+
+        <!-- Right Cards Area -->
+        <div class="approach-cards-grid">
+
+          <!-- Card 1 (Left Column, Middle) -->
+          <div class="approach-card card-left">
+            <div class="approach-icon">🎯</div>
+            <div class="approach-text">
+              <h4>One-to-One Mentoring</h4>
+              <p>Dedicated advisor assigned personally with no hand-offs, no bots, no scripts.</p>
+            </div>
+          </div>
+
+          <!-- Card 2 (Center Column, Top - Featured) -->
+          <div class="approach-card card-center-top featured">
+            <div class="approach-icon">🧠</div>
+            <div class="approach-text">
+              <h4>Scientific Aptitude Analysis</h4>
+              <p>Validated psychometric tools that map your strengths.</p>
+            </div>
+          </div>
+
+          <!-- Card 3 (Center Column, Bottom) -->
+          <div class="approach-card card-center-bottom">
+            <div class="approach-icon">🏛️</div>
+            <div class="approach-text">
+              <h4>Precision Shortlisting</h4>
+              <p>A curated list of 8-12 institutions matched to your profile.</p>
+            </div>
+          </div>
+
+          <!-- Card 4 (Right Column, Top) -->
+          <div class="approach-card card-right-top">
+            <div class="approach-icon">📋</div>
+            <div class="approach-text">
+              <h4>Application Support</h4>
+              <p>Applications, documentations and interviews — reviewed and refined.</p>
+            </div>
+          </div>
+
+          <!-- Card 5 (Right Column, Bottom) -->
+          <div class="approach-card card-right-bottom">
+            <div class="approach-icon">✈️</div>
+            <div class="approach-text">
+              <h4>Study Abroad Guidance</h4>
+              <p>Visa, scholarships, housing, and pre-departure.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Step flow moved below the cards -->
+      <div class="step-flow-wrapper">
+        <div class="step-flow">
+          <div class="step">
+            <div class="step-icon"></div>
+            <span class="step-text">Register</span>
+          </div>
+          <div class="step-connector">
+            <div class="step-connector-fill"></div>
+          </div>
+          <div class="step">
+            <div class="step-icon"></div>
+            <span class="step-text">Guided Counselling</span>
+          </div>
+          <div class="step-connector">
+            <div class="step-connector-fill"></div>
+          </div>
+          <div class="step">
+            <div class="step-icon"></div>
+            <span class="step-text">College Shortlisting</span>
+          </div>
+          <div class="step-connector">
+            <div class="step-connector-fill"></div>
+          </div>
+          <div class="step">
+            <div class="step-icon"></div>
+            <span class="step-text">Onboarding</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+     COURSES & PATHWAYS
+════════════════════════════════════ -->
+  <section id="pathways">
+    <div class="container">
+      <p class="section-label">Academic Directions</p>
+      <h2 class="section-title">Courses &amp; <span class="text-blue">Pathways</span> We <span
+          class="text-blue">Specialise</span> In.</h2>
+      <p class="section-sub">
+        Whether your ambition is medicine in Europe or law at an NLU, our advisors
+        bring deep domain expertise in every major field.
+      </p>
+
+      <div class="pathways-grid">
+
+        <div class="pathway-card">
+          <span class="pathway-emoji">⚙️</span>
+          <h3>Engineering &amp; Technology</h3>
+          <ul class="pathway-list">
+            <li>Various institution - IEM , UPES and many more</li>
+            <li>B.Tech to M.S.</li>
+            <li>CS, AI, Mech, Civil &amp; more</li>
+          </ul>
+          <div class="pathway-cta" onclick="openModal()">Get Expert Advice &rarr;</div>
+        </div>
+
+        <div class="pathway-card">
+          <span class="pathway-emoji">🏥</span>
+          <h3>Medicine &amp; Healthcare</h3>
+          <ul class="pathway-list">
+            <li>MBBS in various colleges in India</li>
+            <li>Pathway programs for the abroad</li>
+          </ul>
+          <div class="pathway-cta" onclick="openModal()">Get Expert Advice &rarr;</div>
+        </div>
+
+        <div class="pathway-card">
+          <span class="pathway-emoji">📊</span>
+          <h3>Management &amp; MBA</h3>
+          <ul class="pathway-list">
+            <li>Top Private B-schools</li>
+            <li>Global MBA at abroad</li>
+          </ul>
+          <div class="pathway-cta" onclick="openModal()">Get Expert Advice &rarr;</div>
+        </div>
+
+        <div class="pathway-card">
+          <span class="pathway-emoji">⚖️</span>
+          <h3>Law</h3>
+          <ul class="pathway-list">
+            <li>Top Law universities in the country</li>
+            <li>LLB, LLM, and bar prep guidance</li>
+            <li>For India &amp; abroad</li>
+          </ul>
+          <div class="pathway-cta" onclick="openModal()">Get Expert Advice &rarr;</div>
+        </div>
+
+        <div class="pathway-card">
+          <span class="pathway-emoji">💹</span>
+          <h3>Arts &amp; Humanities</h3>
+          <ul class="pathway-list">
+            <li>Literature, philosophy, history, psychology</li>
+            <li>Pathways to top liberal arts colleges in India</li>
+          </ul>
+          <div class="pathway-cta" onclick="openModal()">Get Expert Advice &rarr;</div>
+        </div>
+
+        <div class="pathway-card">
+          <span class="pathway-emoji">🎨</span>
+          <h3>Online Programs</h3>
+          <ul class="pathway-list">
+            <li>Exceptional guidance for various online programs</li>
+            <li>Top universities like Manipal, Parul and many more</li>
+          </ul>
+          <div class="pathway-cta" onclick="openModal()">Get Expert Advice &rarr;</div>
+        </div>
+
+        <div class="pathway-card">
+          <span class="pathway-emoji">🖌️</span>
+          <h3>10th &amp; 12th Board Options</h3>
+          <ul class="pathway-list">
+            <li>Open and Flexible Schooling</li>
+            <li>Recognised Boards such as NIOS, BOSSE, NWAC and various
+              Private &amp; Open Schooling Boards
+            </li>
+          </ul>
+          <div class="pathway-cta" onclick="openModal()">Get Expert Advice &rarr;</div>
+        </div>
+
+        <div class="pathway-card">
+          <span class="pathway-emoji">🌍</span>
+          <h3>Global Programs</h3>
+          <ul class="pathway-list">
+            <li>Joint degrees</li>
+            <li>International exchanges</li>
+            <li>Ivy League pathway prep &amp; scholarships</li>
+          </ul>
+          <div class="pathway-cta" onclick="openModal()">Get Expert Advice &rarr;</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+     INTELLIGENT COLLEGE FINDER
+════════════════════════════════════ -->
+  <section id="finder">
+    <div class="container">
+      <p class="section-label">Smart Search</p>
+      <h2 class="section-title">Intelligent <span class="text-blue">College Finder</span>.</h2>
+      <p class="section-sub">
+        Filter thousands of institutions by course, level, destination, and budget —
+        and let our engine surface the very best matches for your profile.
+      </p>
+
+      <div class="finder-box">
+        <div class="finder-filters">
+
+          <div class="filter-group">
+            <label for="f-course">Course / Field</label>
+            <select id="f-course">
+              <option value="">All Fields</option>
+              <option>Engineering &amp; Technology</option>
+              <option>Medicine &amp; Healthcare</option>
+              <option>Management / MBA</option>
+              <option>Law</option>
+              <option>Commerce &amp; Finance</option>
+              <option>Arts &amp; Humanities</option>
+              <option>Design &amp; Architecture</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="f-level">Study Level</label>
+            <select id="f-level">
+              <option value="">All Levels</option>
+              <option>Class 10-12</option>
+              <option>Undergraduate (UG)</option>
+              <option>Postgraduate (PG)</option>
+              <option>Doctoral / PhD</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="f-dest">Destination</label>
+            <select id="f-dest">
+              <option value="">India &amp; Abroad</option>
+              <option>India</option>
+              <option>United Kingdom</option>
+              <option>United States</option>
+              <option>Canada</option>
+              <option>Australia</option>
+              <option>Germany</option>
+              <option>Singapore</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="f-budget">Annual Budget (INR)</label>
+            <select id="f-budget">
+              <option value="">Any Budget</option>
+              <option>Under ₹5 Lakh</option>
+              <option>₹5 – ₹15 Lakh</option>
+              <option>₹15 – ₹30 Lakh</option>
+              <option>₹30 Lakh +</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="finder-btn-row">
+          <button class="btn-primary" style="padding:.9rem 2.8rem;font-size:1rem;">
+            Find Best Matches &rarr;
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Results -->
+      <div class="finder-results" id="finder-results">
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+     TOP PARTNER INSTITUTIONS
+════════════════════════════════════ -->
+  <section id="institutions">
+    <div class="container">
+      <p class="section-label">Our Network</p>
+      <h2 class="section-title">Top Partner <span class="text-blue">Institutions</span>.</h2>
+      <p class="section-sub">
+        We have established admissions partnerships with elite universities across
+        India and the globe, giving your application the advocacy it truly deserves.
+      </p>
+
+      <div class="inst-grid">
+
+        <div class="inst-card">
+          <div class="inst-banner" style="background:linear-gradient(135deg,#1a237e,#283593);">🎓</div>
+          <div class="inst-body">
+            <div class="inst-header">
+              <div>
+                <h3>Symbiosis International University</h3>
+                <p class="inst-loc">📍 Pune, Maharashtra · Est. 1971</p>
+              </div>
+              <span class="inst-rating">★ 5.0</span>
+            </div>
+            <div class="inst-programs">
+              <span class="tag">Law</span>
+              <span class="tag">Management</span>
+              <span class="tag">Literature</span>
+              <span class="tag">Engineering</span>
+            </div>
+            <button class="btn-primary" onclick="openModal()">Admission Assistance</button>
+          </div>
+        </div>
+
+        <div class="inst-card">
+          <div class="inst-banner" style="background:linear-gradient(135deg,#004d40,#00695c);">🏛️</div>
+          <div class="inst-body">
+            <div class="inst-header">
+              <div>
+                <h3>Calcutta Business School</h3>
+                <p class="inst-loc">📍 Kolkata, West Bengal · Est. 2000</p>
+              </div>
+              <span class="inst-rating">★ 5.0</span>
+            </div>
+            <div class="inst-programs">
+              <span class="tag">MBA</span>
+              <span class="tag">PGDM</span>
+              <span class="tag">Executive MBA</span>
+            </div>
+            <button class="btn-primary" onclick="openModal()">Admission Assistance</button>
+          </div>
+        </div>
+
+        <div class="inst-card">
+          <div class="inst-banner" style="background:linear-gradient(135deg,#4a148c,#6a1b9a);">🌐</div>
+          <div class="inst-body">
+            <div class="inst-header">
+              <div>
+                <h3>Manipal University</h3>
+                <p class="inst-loc">📍 Manipal, Karnataka · Est. 1953</p>
+              </div>
+              <span class="inst-rating">★ 5.0</span>
+            </div>
+            <div class="inst-programs">
+              <span class="tag">CS &amp; AI</span>
+              <span class="tag">Business</span>
+              <span class="tag">Engineering</span>
+            </div>
+            <button class="btn-primary" onclick="openModal()">Admission Assistance</button>
+          </div>
+        </div>
+
+        <div class="inst-card">
+          <div class="inst-banner" style="background:linear-gradient(135deg,#b71c1c,#c62828);">🔬</div>
+          <div class="inst-body">
+            <div class="inst-header">
+              <div>
+                <h3>MGMC</h3>
+                <p class="inst-loc">📍 Jaipur, Rajasthan</p>
+              </div>
+              <span class="inst-rating">★ 4.9</span>
+            </div>
+            <div class="inst-programs">
+              <span class="tag">MBBS</span>
+              <span class="tag">BDS</span>
+              <span class="tag">BAMS</span>
+            </div>
+            <button class="btn-primary" onclick="openModal()">Admission Assistance</button>
+          </div>
+        </div>
+
+        <div class="inst-card">
+          <div class="inst-banner" style="background:linear-gradient(135deg,#e65100,#ef6c00);">⚖️</div>
+          <div class="inst-body">
+            <div class="inst-header">
+              <div>
+                <h3>KIIT School of Law</h3>
+                <p class="inst-loc">📍 Bhubaneswar, Odisha · Est. 2009</p>
+              </div>
+              <span class="inst-rating">★ 4.8</span>
+            </div>
+            <div class="inst-programs">
+              <span class="tag">LLB</span>
+              <span class="tag">LLM</span>
+              <span class="tag">BA+LLB</span>
+            </div>
+            <button class="btn-primary" onclick="openModal()">Admission Assistance</button>
+          </div>
+        </div>
+
+        <div class="inst-card">
+          <div class="inst-banner" style="background:linear-gradient(135deg,#006064,#00838f);">🌏</div>
+          <div class="inst-body">
+            <div class="inst-header">
+              <div>
+                <h3>University of Melbourne</h3>
+                <p class="inst-loc">📍 Melbourne, Australia · QS #33</p>
+              </div>
+              <span class="inst-rating">★ 4.8</span>
+            </div>
+            <div class="inst-programs">
+              <span class="tag">Medicine</span>
+              <span class="tag">Law</span>
+              <span class="tag">Arts</span>
+            </div>
+            <button class="btn-primary" onclick="openModal()">Admission Assistance</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+     WHY CHOOSE US
+════════════════════════════════════ -->
+  <section id="why">
+    <div class="container">
+      <p class="section-label">Why College Nexus</p>
+      <h2 class="section-title">What Sets Us Apart From Every <span class="text-blue">Other Consultancy</span>.</h2>
+      <p class="section-sub">
+        We work with a deliberately limited number of students each season —
+        so every family receives the full attention they deserve.
+      </p>
+
+      <div class="why-marquee-wrapper">
+        <div class="why-marquee-track">
+
+          <!-- Original 6 Cards -->
+          <div class="why-card">
+            <div class="why-icon">👤</div>
+            <h3>Radically Personalized</h3>
+            <p>No templates, no batch counselling. Every plan is built from scratch around your child's unique profile,
+              aspirations, and strengths.</p>
+
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">🏆</div>
+            <h3>Experienced Advisors</h3>
+            <p>Every advisor holds a postgraduate degree from a top-ranked institution and has personally navigated the
+              admissions process you're facing.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">✅</div>
+            <h3>Verified Institutions Only</h3>
+            <p>We partner exclusively with accredited, high-placement institutions. We have zero incentive to push any
+              particular college over another.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">🔄</div>
+            <h3>End-to-End Support</h3>
+            <p>From career assessment to visa approval — one advisor, one relationship, zero handoffs across the entire
+              journey.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">🔍</div>
+            <h3>Complete Transparency</h3>
+            <p>No hidden fees, no secret commissions from colleges. Our only loyalty is to your family's best possible
+              outcome.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🎯</div>
+            <h3>Limited Enrollment</h3>
+            <p>We accept a maximum of 40 new students per season. This deliberate scarcity is how we protect quality and
+              maintain a 98% success rate.</p>
+          </div>
+
+          <!-- Duplicated 6 Cards for Seamless Looping -->
+          <div class="why-card">
+            <div class="why-icon">👤</div>
+            <h3>Radically Personalized</h3>
+            <p>No templates, no batch counselling. Every plan is built from scratch around your child's unique profile,
+              aspirations, and strengths.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">🏆</div>
+            <h3>Experienced Advisors</h3>
+            <p>Every advisor holds a postgraduate degree from a top-ranked institution and has personally navigated the
+              admissions process you're facing.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">✅</div>
+            <h3>Verified Institutions Only</h3>
+            <p>We partner exclusively with accredited, high-placement institutions. We have zero incentive to push any
+              particular college over another.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">🔄</div>
+            <h3>End-to-End Support</h3>
+            <p>From career assessment to visa approval — one advisor, one relationship, zero handoffs across the entire
+              journey.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">🪟</div>
+            <h3>Complete Transparency</h3>
+            <p>No hidden fees, no secret commissions from colleges. Our only loyalty is to your family's best possible
+              outcome.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">🎯</div>
+            <h3>Limited Enrollment</h3>
+            <p>We accept a maximum of 40 new students per season. This deliberate scarcity is how we protect quality and
+              maintain a 98% success rate.</p>
+          </div>
+
+        </div>
+      </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+     SUCCESS STORIES
+════════════════════════════════════ -->
+  <section id="testimonials">
+    <div class="container">
+      <p class="section-label">Success Stories</p>
+      <h2 class="section-title"><span class="text-blue">Futures</span> We Have Helped Shape.</h2>
+      <p class="section-sub">
+        Real students, real placements — and real families who now sleep soundly
+        knowing their child is exactly where they were meant to be.
+      </p>
+
+      <div class="testi-grid">
+
+        <div class="testi-card">
+          <div class="quote-mark" aria-hidden="true">"</div>
+          <p class="testi-quote">
+            I am truly thankful to CollegeNexus, Admission Consultancy for their excellent support and guidanc. Their
+            team is very professional,
+            cooperative and trustworthy. They helped me choose the right course and college with complete transparency.
+            The admission process was smooth and stress-free. I highly
+            recommend this Consultancy to every student who wants a secured future.
+          </p>
+          <div class="testi-person">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#0052CC,#1a6fe8);">A</div>
+            <div>
+              <div class="testi-name">Sneha Sinha</div>
+              <div class="testi-meta">B.Tech AI · BITS Pilani, India</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="quote-mark" aria-hidden="true">"</div>
+          <p class="testi-quote">
+            I took admission guidance form CollegeNexus Consultancy and my experience was amazing. They guided me
+            properly at every step and helped me get admission in a good college. The entire process was smooth and
+            transparent.
+            I would definitely recommend this Consultancy to all students. Thank you so much!
+          </p>
+          <div class="testi-person">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#7c3aed,#9333ea);">P</div>
+            <div>
+              <div class="testi-name">Kunal Kumar Chatterjee</div>
+              <div class="testi-meta">BBA · IEM Kolkata, India</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="quote-mark" aria-hidden="true">"</div>
+          <p class="testi-quote">
+            CollegeNexus(Admission Consultancy) truly helped me shape my future. From counselling to final admission,
+            everything was handled professionally. Their
+            team is knowledgeable, polite and supportive. I am extremely satisfied with their service and highly
+            recommend everyone.
+          </p>
+          <div class="testi-person">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#059669,#10b981);">R</div>
+            <div>
+              <div class="testi-name">Prince Patel</div>
+              <div class="testi-meta">MBA · IIM Bangalore, India</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+     FINAL CONVERSION SECTION
+════════════════════════════════════ -->
+  <section id="cta" aria-label="Call to action">
+    <div class="container" style="position:relative;z-index:1;">
+      <p class="section-label" style="justify-content:center;">Take the First Step</p>
+      <h2 class="section-title" style="text-align:center;margin-inline:auto;">
+        Still Unsure About the <span class="text-blue">Right Path</span>?
+      </h2>
+      <p class="section-sub" style="text-align:center;margin-inline:auto;margin-bottom:2.5rem;">
+        Speak directly with an expert advisor and gain complete clarity —
+        no sales pitch, no pressure. Just honest, expert guidance built
+        around your child's unique future.
+      </p>
+      <div style="text-align:center;">
+        <button class="btn-primary cta-btn-large" onclick="openModal()">
+          Schedule Your Private Consultation &rarr;
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════
+     FOOTER
+════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#" class="logo" aria-label="College Nexus Home">
+            <img src="logo (1).png" alt="College Nexus" class="logo-img" />
+          </a>
+          <p>
+            Boutique career counselling for students who deserve more than generic advice.
+            Guiding India's brightest minds to their ideal futures since 2015.
+          </p>
+          <div class="footer-social">
+            <a class="social-btn" href="#" aria-label="LinkedIn">in</a>
+            <a class="social-btn" href="#" aria-label="Instagram">IG</a>
+            <a class="social-btn" href="#" aria-label="Twitter / X">𝕏</a>
+            <a class="social-btn" href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#problem">About Us</a></li>
+            <li><a href="#pathways">Our Services</a></li>
+            <li><a href="#finder">College Finder</a></li>
+            <li><a href="#testimonials">Success Stories</a></li>
+            <li><a href="#cta">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#cta">Class 10–12 Counselling</a></li>
+            <li><a href="#cta">Undergraduate Admissions</a></li>
+            <li><a href="#cta">Postgraduate Admissions</a></li>
+            <li><a href="#cta">Study Abroad</a></li>
+            <li><a href="#cta">Scholarship Guidance</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li>📍 2nd Floor, C-Block, Nirode Apartment, L Road, Near Hyundai Showroom, KVC Center, Bistupur,
+              Jamshedpur, Jharkhand 831009 </li>
+            <li>✉️ <a href="mailto:collegenexus05@gmail.com">collegenexus05@gmail.com</a></li>
+            <li>📞 <a href="tel:+919279330928">+91 9279330928</a></li>
+            <li>🕐 Mon–Sat, 9 am – 7 pm IST</li>
+          </ul>
+        </div>
+
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 College Nexus. All rights reserved.</p>
+        <p>Developed by <a href="https://nextdiffstudios.com" target="_blank" rel="noopener noreferrer"
+            style="color:inherit;text-decoration:none;">NextDiff Studios</a></p>
+        <p>Privacy Policy &nbsp;·&nbsp; Terms of Service &nbsp;·&nbsp; Refund Policy</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════════
+     MOBILE FLOATING CTA
+════════════════════════════════════ -->
+  <div id="float-cta" aria-label="Quick booking">
+    <button class="btn-primary" onclick="openModal()">Book Free Session &rarr;</button>
+  </div>
+
+  <!-- ════════════════════════════════════
+     CONSULTATION MODAL
+════════════════════════════════════ -->
+  <div id="modal-overlay" role="dialog" aria-modal="true" aria-label="Consultation request">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close modal">&times;</button>
+
+      <!-- Form -->
+      <div id="modal-form-content">
+        <h2>Request Your Private Consultation</h2>
+        <p class="modal-sub">
+          Fill in your details and a senior advisor will reach out personally within 24 hours.
+        </p>
+
+        <form id="consult-form" action="https://formsubmit.co/ajax/collegenexus05@gmail.com" method="POST" novalidate>
+
+          <!-- FormSubmit Configuration -->
+          <input type="hidden" name="_autoresponse"
+            value="Thank you for requesting a consultation with College Nexus. Our senior advisor will reach out to you within 24 hours.">
+          <input type="hidden" name="_subject" value="New Consultation Request for College Nexus">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+
+          <div class="form-grid">
+
+            <div class="form-field">
+              <label for="m-name">Full Name *</label>
+              <input id="m-name" name="Full Name" type="text" placeholder="e.g. Arjun Mehta" required />
+            </div>
+
+            <div class="form-field">
+              <label for="m-phone">Phone Number *</label>
+              <input id="m-phone" name="Phone Number" type="tel" placeholder="+91 98765 43210" required />
+            </div>
+
+            <div class="form-field full">
+              <label for="m-email">Email Address *</label>
+              <input id="m-email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="m-qual">Current Qualification *</label>
+              <select id="m-qual" name="Current Qualification" required>
+                <option value="">Select level</option>
+                <option>Class 10</option>
+                <option>Class 11</option>
+                <option>Class 12 / Passed</option>
+                <option>Undergraduate Student</option>
+                <option>UG Graduate</option>
+                <option>Postgraduate Student</option>
+                <option>Working Professional</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="m-field">Interested Field *</label>
+              <select id="m-field" name="Interested Field" required>
+                <option value="">Select field</option>
+                <option>Engineering &amp; Technology</option>
+                <option>Medicine &amp; Healthcare</option>
+                <option>Management / MBA</option>
+                <option>Law</option>
+                <option>Commerce &amp; Finance</option>
+                <option>Arts &amp; Humanities</option>
+                <option>Design &amp; Architecture</option>
+                <option>Not Sure Yet</option>
+              </select>
+            </div>
+
+            <div class="form-field full">
+              <label for="m-dest">Preferred Study Destination *</label>
+              <select id="m-dest" name="Study Destination" required>
+                <option value="">Select destination</option>
+                <option>India</option>
+                <option>United Kingdom</option>
+                <option>United States</option>
+                <option>Canada</option>
+                <option>Australia</option>
+                <option>Germany</option>
+                <option>Singapore</option>
+                <option>Open to Recommendations</option>
+              </select>
+            </div>
+
+            <div class="form-field full">
+              <label for="m-msg">Message (optional)</label>
+              <textarea id="m-msg" name="Message"
+                placeholder="Tell us briefly about your goals, concerns, or any specific questions..."></textarea>
+            </div>
+
+          </div>
+
+          <button type="submit" class="btn-primary modal-submit">
+            Request Consultation &rarr;
+          </button>
+        </form>
+      </div>
+
+      <!-- Success -->
+      <div class="modal-success" id="modal-success" aria-live="polite">
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <h3>You're all set.</h3>
+        <p>
+          Thank you for reaching out. One of our senior advisors will contact you
+          personally within 24 hours to schedule your private session.
+        </p>
+        <p class="note">Check your inbox — a confirmation email is on its way.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════
+     SCRIPTS — GSAP CDN + main.js
+════════════════════════════════════ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js" defer></script>
+  <script src="main.js" defer></script>
+
+</body>
+
+</html>
